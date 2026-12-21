@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#faf9fd" />
+    <title>공부책장 — 학년·과목별 문제집 추천</title>
+    <meta name="description" content="학년과 과목에 맞는 실제 문제집을 찾고, 공부 목표에 따라 비교해 보세요." />
+    <meta property="og:title" content="공부책장 — 학년·과목별 문제집 추천" />
+    <meta property="og:description" content="학년과 과목에 맞는 실제 문제집을 찾고, 공부 목표에 따라 비교해 보세요." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#finder">문제집 찾기로 건너뛰기</a>
+    <header class="site-header"><div class="wrap header-inner">
+      <a class="brand" href="./"><img src="./favicon.svg" width="34" height="34" alt="" />공부책장</a>
+      <a class="header-link" href="#finder">문제집 찾기 <span aria-hidden="true">↘</span></a>
+    </div></header>
+    <main class="wrap">
+      <section class="hero" aria-labelledby="intro">
+        <div class="hero-copy"><span class="hero-tag">우리 집 공부 길잡이</span><h1 id="intro">내 학년에 맞는<br />문제집을 찾아요</h1><p>학년과 과목을 고르고, 지금 내게 필요한<br class="desktop-br" /> 문제집부터 찾아보세요.</p></div>
+        <div class="illustration" aria-hidden="true"><i class="spark one">✦</i><i class="spark two">✧</i><i class="spark three">✦</i><div class="notebook back"></div><div class="notebook front"><span>나의 공부 노트</span><b>한 장씩,<br />차근차근.</b><i>✎</i></div><div class="pencil"></div></div>
+      </section>
+      <section class="finder" id="finder" aria-labelledby="find-title"><div class="section-head"><h2 id="find-title">문제집 찾기</h2><p>학년과 과목을 고르면 추천이 바뀌고, 공부 목표에 맞는 추천을 먼저 보여드려요.</p></div>
+        <div class="filters" id="filters">
+          <div class="field"><label for="grade">학년</label><select id="grade" name="grade"></select></div>
+          <div class="field"><label for="subject">과목</label><select id="subject" name="subject"></select></div>
+          <div class="field"><label for="goal">공부 목표</label><select id="goal" name="goal"></select></div>
+        </div>
+        <p class="note" id="subject-note" hidden>초등 1~2학년 영어·사회·과학 추천은 학교 진도용이 아닌 기초·탐구용이에요.</p>
+        <div class="results-head"><h2 id="results-title">추천 문제집</h2><p id="result-count" role="status"></p></div>
+        <div class="results" id="results"></div>
+        <p class="note">구매 전 학기와 교육과정을 확인해 주세요. 중·고등 교재는 학교에서 배우는 세부 과목과도 맞춰 보세요.</p>
+      </section>
+    </main>
+    <footer class="wrap footer"><strong>공부책장</strong><span>내게 맞는 한 권부터 시작해요.</span></footer>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
